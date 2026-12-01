@@ -9,9 +9,13 @@ Nothing goes through the internet. Files travel straight from one device to the 
 |---|---|
 | ![Passe on the desktop showing nearby devices](screenshots/desktop-light.png) | ![Passe on the desktop receiving a file](screenshots/desktop-dark.png) |
 
-| Android tablet | iPhone |
+| Android tablet |
+|---|
+| ![Passe on an Android tablet](screenshots/tablet.png) |
+
+| Android phone | iPhone |
 |---|---|
-| ![Passe on an Android tablet](screenshots/tablet.png) | ![Passe on an iPhone](screenshots/iphone.png) |
+| <img src="screenshots/android-phone.png" alt="Passe on an Android phone" width="300"> | <img src="screenshots/iphone.png" alt="Passe on an iPhone" width="300"> |
 
 ## Download
 
