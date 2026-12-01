@@ -27,7 +27,7 @@ Get the latest version from the **[Releases page](../../releases/latest)**.
 | Ubuntu, Debian, Mint | `passe_x.y.z-1_amd64.deb` |
 | Fedora, openSUSE | `passe-x.y.z-1.x86_64.rpm` |
 | macOS on Apple Silicon (M1 or later) | `Passe-x.y.z.dmg` |
-| Android 10 or later | `Passe-x.y.z.apk`, when attached to the release |
+| Android 10 or later (phone or tablet) | `Passe-x.y.z.apk` |
 
 The iPhone app isn't available for download yet.
 
