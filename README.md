@@ -24,7 +24,7 @@ Get the latest version from the **[Releases page](../../releases/latest)**.
 | System | File |
 |---|---|
 | Windows 10 / 11 | `Passe-x.y.z.msi` (or `.exe`) |
-| Ubuntu, Debian, Mint | `passe_x.y.z-1_amd64.deb` |
+| Ubuntu, Debian, Mint | `passe_x.y.z_amd64.deb` |
 | Fedora, openSUSE | `passe-x.y.z-1.x86_64.rpm` |
 | macOS on Apple Silicon (M1 or later) | `Passe-x.y.z.dmg` |
 | Android 10 or later (phone or tablet) | `Passe-x.y.z.apk` |
